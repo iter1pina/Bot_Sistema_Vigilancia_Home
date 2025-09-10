@@ -1,0 +1,6 @@
+opencv-python
+numpy
+python-telegram-bot
+Pillow
+python-dotenv
+ultralytics
